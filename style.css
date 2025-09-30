@@ -4,3 +4,12 @@ body{
     font-size: 1em;
     font-style: italic;
 }
+
+.card {
+    width: 500px;
+    padding:20px ;
+    border:solid black 4px;
+    margin: 20px;
+    background-color: rosybrown;
+}
+/* 500+20+20+8, .card = 548px */
