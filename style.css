@@ -11,8 +11,20 @@ body{
     border:solid black 4px;
     margin: 20px;
     background-color: rosybrown;
+    box-shadow: 15px 15px 13px 10px rgb(102, 69, 69);
+    border-radius: 20px;
+    margin: 20px;
 }
 /* 500+20+20+8, .card = 548px */
+
+.highlight{
+    background-color: rgba(110, 187, 238, 0.808);
+    box-shadow: 15px 15px 20px 10px rgb(140, 227, 253);
+    border-radius: 30px;
+    padding:20px ;
+    width: 500px;
+    margin: 50px;
+}
 
 
 header{
