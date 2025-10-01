@@ -18,3 +18,21 @@ body{
 header{
     background-color: yellow;
 }
+
+p{
+    color: #333;
+}
+
+.lead{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#unique{
+    color: orange;
+    font-style: italic;
+}
+
+* {
+    padding: 30px;
+}
