@@ -16,11 +16,12 @@ body{
 
 
 header{
-    background-color: yellow;
+    background-color: rgba(151, 124, 34, 0.664);
 }
 
 p{
     color: #333;
+    line-height: 1.5;
 }
 
 .lead{
@@ -33,6 +34,22 @@ p{
     font-style: italic;
 }
 
-* {
-    padding: 30px;
+h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size:30px ;
+    text-align:center ;
+    border: solid;
+    margin-left: 800px ;
+    margin-right: 800px ;
+    background-color: rgba(202, 176, 89, 0.664);
+}
+
+h2{
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+    font-size:20px ;
+    text-align: center ;
+}
+
+a{
+    color: rgb(83, 22, 22);
 }
