@@ -66,6 +66,14 @@ h2{
 a{
     color: rgb(83, 22, 22);
 }
+a:hover{
+    color: rgb(145, 5, 5);
+    text-decoration: underline;
+}
+
+a:visited{
+    color: rgb(75, 53, 53);
+}
 
 .centered{
     margin:100px auto;
