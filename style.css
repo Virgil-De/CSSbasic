@@ -8,12 +8,77 @@ body{
 .card {
     width: 500px;
     padding:20px ;
-    border:solid black 4px;
+    border:solid rgb(248, 0, 0) 4px;
     margin: 20px;
     background-color: rosybrown;
+    box-shadow: 15px 15px 13px 10px rgb(102, 69, 69);
+    border-radius: 20px;
+    margin: 20px;
 }
 /* 500+20+20+8, .card = 548px */
 
+.highlight{
+    background-color: rgba(110, 187, 238, 0.808);
+    box-shadow: 15px 15px 20px 10px rgb(140, 227, 253);
+    border-radius: 30px;
+    padding:20px ;
+    width: 500px;
+    margin: 50px;
+}
+
+
+
+header{
+    background-color: rgba(151, 124, 34, 0.664);
+}
+
+p{
+    color: #333;
+    line-height: 1.5;
+}
+
+p.lead{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#unique{
+    color: orange;
+    font-style: italic;
+}
+
 h1{
-    
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size:30px ;
+    text-align:center ;
+    border: solid;
+    margin-left: 80px ;
+    margin-right: 80px ;
+    background-color: rgba(202, 176, 89, 0.664);
+}
+
+h2{
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+    font-size:20px ;
+    text-align: center ;
+}
+
+a{
+    color: rgb(83, 22, 22);
+}
+a:hover{
+    color: rgb(145, 5, 5);
+    text-decoration: underline;
+}
+
+a:visited{
+    color: rgb(75, 53, 53);
+}
+
+.centered{
+    margin:100px auto;
+    border: solid;
+    padding: 5%;
+    min-width: 10px;
+    max-width: 100px;
 }
