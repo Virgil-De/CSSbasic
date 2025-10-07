@@ -36,7 +36,10 @@ p{
     color: #333;
     line-height: 1.5;
 }
-
+p:hover {
+    color: red;
+    font-size: 60px;
+}
 p.lead{
     font-size: 18px;
     font-weight: 600;
